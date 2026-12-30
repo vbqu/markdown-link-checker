@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docpathcheck"
+version = "0.1.0"
+description = "Check local Markdown links and filename capitalization offline"
+authors = [{name = "vbqu"}]
+requires-python = ">=3.9"
+readme = "README.md"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+docpathcheck = "docpathcheck:main"
+
+[tool.setuptools]
+py-modules = ["docpathcheck"]
