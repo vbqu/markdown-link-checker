@@ -1,10 +1,10 @@
-# DocPathCheck
+# Markdown Link Checker · DocPathCheck
 
 **Catch broken local links before you push.** A Python command-line tool by [vbqu](https://github.com/vbqu).
 
 A screenshot named `preview.png` can appear to work as `Preview.png` on your laptop. Someone browsing the repository on another system might see a broken image. DocPathCheck checks spelling against the actual names on disk.
 
-[Download the source](https://github.com/vbqu/DocPathCheck/archive/refs/heads/main.zip) · [MIT license](LICENSE)
+[Download the source](https://github.com/vbqu/markdown-link-checker/archive/refs/heads/main.zip) · [MIT license](LICENSE)
 
 ## Example
 
